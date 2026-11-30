@@ -268,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0890-find-and-replace-pattern](https://github.com/saimanupadala/leetcode-problems-/tree/master/0890-find-and-replace-pattern) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/saimanupadala/leetcode-problems-/tree/master/0893-groups-of-special-equivalent-strings) |
 | [0899-orderly-queue](https://github.com/saimanupadala/leetcode-problems-/tree/master/0899-orderly-queue) |
+| [0902-numbers-at-most-n-given-digit-set](https://github.com/saimanupadala/leetcode-problems-/tree/master/0902-numbers-at-most-n-given-digit-set) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -405,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0887-super-egg-drop](https://github.com/saimanupadala/leetcode-problems-/tree/master/0887-super-egg-drop) |
 | [0894-all-possible-full-binary-trees](https://github.com/saimanupadala/leetcode-problems-/tree/master/0894-all-possible-full-binary-trees) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/saimanupadala/leetcode-problems-/tree/master/0898-bitwise-ors-of-subarrays) |
+| [0902-numbers-at-most-n-given-digit-set](https://github.com/saimanupadala/leetcode-problems-/tree/master/0902-numbers-at-most-n-given-digit-set) |
 ## Math
 |  |
 | ------- |
@@ -541,6 +543,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0887-super-egg-drop](https://github.com/saimanupadala/leetcode-problems-/tree/master/0887-super-egg-drop) |
 | [0892-surface-area-of-3d-shapes](https://github.com/saimanupadala/leetcode-problems-/tree/master/0892-surface-area-of-3d-shapes) |
 | [0899-orderly-queue](https://github.com/saimanupadala/leetcode-problems-/tree/master/0899-orderly-queue) |
+| [0902-numbers-at-most-n-given-digit-set](https://github.com/saimanupadala/leetcode-problems-/tree/master/0902-numbers-at-most-n-given-digit-set) |
 ## String Matching
 |  |
 | ------- |
@@ -1119,6 +1122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0896-monotonic-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0896-monotonic-array) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/saimanupadala/leetcode-problems-/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0900-rle-iterator](https://github.com/saimanupadala/leetcode-problems-/tree/master/0900-rle-iterator) |
+| [0902-numbers-at-most-n-given-digit-set](https://github.com/saimanupadala/leetcode-problems-/tree/master/0902-numbers-at-most-n-given-digit-set) |
 ## Greedy
 |  |
 | ------- |
@@ -1604,6 +1608,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0878-nth-magical-number](https://github.com/saimanupadala/leetcode-problems-/tree/master/0878-nth-magical-number) |
 | [0887-super-egg-drop](https://github.com/saimanupadala/leetcode-problems-/tree/master/0887-super-egg-drop) |
 | [0888-fair-candy-swap](https://github.com/saimanupadala/leetcode-problems-/tree/master/0888-fair-candy-swap) |
+| [0902-numbers-at-most-n-given-digit-set](https://github.com/saimanupadala/leetcode-problems-/tree/master/0902-numbers-at-most-n-given-digit-set) |
 ## Matrix
 |  |
 | ------- |
