@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0870-advantage-shuffle](https://github.com/saimanupadala/leetcode-problems-/tree/master/0870-advantage-shuffle) |
 | [0876-middle-of-the-linked-list](https://github.com/saimanupadala/leetcode-problems-/tree/master/0876-middle-of-the-linked-list) |
 | [0881-boats-to-save-people](https://github.com/saimanupadala/leetcode-problems-/tree/master/0881-boats-to-save-people) |
+| [0905-sort-array-by-parity](https://github.com/saimanupadala/leetcode-problems-/tree/master/0905-sort-array-by-parity) |
 ## String
 |  |
 | ------- |
@@ -1127,6 +1128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0900-rle-iterator](https://github.com/saimanupadala/leetcode-problems-/tree/master/0900-rle-iterator) |
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/saimanupadala/leetcode-problems-/tree/master/0902-numbers-at-most-n-given-digit-set) |
 | [0904-fruit-into-baskets](https://github.com/saimanupadala/leetcode-problems-/tree/master/0904-fruit-into-baskets) |
+| [0905-sort-array-by-parity](https://github.com/saimanupadala/leetcode-problems-/tree/master/0905-sort-array-by-parity) |
 ## Greedy
 |  |
 | ------- |
@@ -1297,6 +1299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0888-fair-candy-swap](https://github.com/saimanupadala/leetcode-problems-/tree/master/0888-fair-candy-swap) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/saimanupadala/leetcode-problems-/tree/master/0893-groups-of-special-equivalent-strings) |
 | [0899-orderly-queue](https://github.com/saimanupadala/leetcode-problems-/tree/master/0899-orderly-queue) |
+| [0905-sort-array-by-parity](https://github.com/saimanupadala/leetcode-problems-/tree/master/0905-sort-array-by-parity) |
 ## Backtracking
 |  |
 | ------- |
