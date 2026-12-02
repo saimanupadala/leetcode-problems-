@@ -550,6 +550,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0899-orderly-queue](https://github.com/saimanupadala/leetcode-problems-/tree/master/0899-orderly-queue) |
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/saimanupadala/leetcode-problems-/tree/master/0902-numbers-at-most-n-given-digit-set) |
 | [0906-super-palindromes](https://github.com/saimanupadala/leetcode-problems-/tree/master/0906-super-palindromes) |
+| [0908-smallest-range-i](https://github.com/saimanupadala/leetcode-problems-/tree/master/0908-smallest-range-i) |
 ## String Matching
 |  |
 | ------- |
@@ -1133,6 +1134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/saimanupadala/leetcode-problems-/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/saimanupadala/leetcode-problems-/tree/master/0905-sort-array-by-parity) |
 | [0907-sum-of-subarray-minimums](https://github.com/saimanupadala/leetcode-problems-/tree/master/0907-sum-of-subarray-minimums) |
+| [0908-smallest-range-i](https://github.com/saimanupadala/leetcode-problems-/tree/master/0908-smallest-range-i) |
 ## Greedy
 |  |
 | ------- |
