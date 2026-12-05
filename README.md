@@ -1146,6 +1146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0911-online-election](https://github.com/saimanupadala/leetcode-problems-/tree/master/0911-online-election) |
 | [0912-sort-an-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0912-sort-an-array) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/saimanupadala/leetcode-problems-/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [0915-partition-array-into-disjoint-intervals](https://github.com/saimanupadala/leetcode-problems-/tree/master/0915-partition-array-into-disjoint-intervals) |
 ## Greedy
 |  |
 | ------- |
