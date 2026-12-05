@@ -272,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/saimanupadala/leetcode-problems-/tree/master/0902-numbers-at-most-n-given-digit-set) |
 | [0903-valid-permutations-for-di-sequence](https://github.com/saimanupadala/leetcode-problems-/tree/master/0903-valid-permutations-for-di-sequence) |
 | [0906-super-palindromes](https://github.com/saimanupadala/leetcode-problems-/tree/master/0906-super-palindromes) |
+| [0916-word-subsets](https://github.com/saimanupadala/leetcode-problems-/tree/master/0916-word-subsets) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -793,6 +794,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/saimanupadala/leetcode-problems-/tree/master/0904-fruit-into-baskets) |
 | [0911-online-election](https://github.com/saimanupadala/leetcode-problems-/tree/master/0911-online-election) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/saimanupadala/leetcode-problems-/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [0916-word-subsets](https://github.com/saimanupadala/leetcode-problems-/tree/master/0916-word-subsets) |
 ## Array
 |  |
 | ------- |
@@ -1147,6 +1149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0912-sort-an-array) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/saimanupadala/leetcode-problems-/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0915-partition-array-into-disjoint-intervals](https://github.com/saimanupadala/leetcode-problems-/tree/master/0915-partition-array-into-disjoint-intervals) |
+| [0916-word-subsets](https://github.com/saimanupadala/leetcode-problems-/tree/master/0916-word-subsets) |
 ## Greedy
 |  |
 | ------- |
