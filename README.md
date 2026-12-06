@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/saimanupadala/leetcode-problems-/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/saimanupadala/leetcode-problems-/tree/master/0905-sort-array-by-parity) |
 | [0917-reverse-only-letters](https://github.com/saimanupadala/leetcode-problems-/tree/master/0917-reverse-only-letters) |
+| [0922-sort-array-by-parity-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0922-sort-array-by-parity-ii) |
 ## String
 |  |
 | ------- |
@@ -1157,6 +1158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0915-partition-array-into-disjoint-intervals](https://github.com/saimanupadala/leetcode-problems-/tree/master/0915-partition-array-into-disjoint-intervals) |
 | [0916-word-subsets](https://github.com/saimanupadala/leetcode-problems-/tree/master/0916-word-subsets) |
 | [0918-maximum-sum-circular-subarray](https://github.com/saimanupadala/leetcode-problems-/tree/master/0918-maximum-sum-circular-subarray) |
+| [0922-sort-array-by-parity-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0922-sort-array-by-parity-ii) |
 ## Greedy
 |  |
 | ------- |
@@ -1332,6 +1334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/saimanupadala/leetcode-problems-/tree/master/0905-sort-array-by-parity) |
 | [0910-smallest-range-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0910-smallest-range-ii) |
 | [0912-sort-an-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0912-sort-an-array) |
+| [0922-sort-array-by-parity-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0922-sort-array-by-parity-ii) |
 ## Backtracking
 |  |
 | ------- |
