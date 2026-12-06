@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/saimanupadala/leetcode-problems-/tree/master/0905-sort-array-by-parity) |
 | [0917-reverse-only-letters](https://github.com/saimanupadala/leetcode-problems-/tree/master/0917-reverse-only-letters) |
 | [0922-sort-array-by-parity-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0922-sort-array-by-parity-ii) |
+| [0923-3sum-with-multiplicity](https://github.com/saimanupadala/leetcode-problems-/tree/master/0923-3sum-with-multiplicity) |
 ## String
 |  |
 | ------- |
@@ -802,6 +803,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0911-online-election](https://github.com/saimanupadala/leetcode-problems-/tree/master/0911-online-election) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/saimanupadala/leetcode-problems-/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0916-word-subsets](https://github.com/saimanupadala/leetcode-problems-/tree/master/0916-word-subsets) |
+| [0923-3sum-with-multiplicity](https://github.com/saimanupadala/leetcode-problems-/tree/master/0923-3sum-with-multiplicity) |
 ## Array
 |  |
 | ------- |
@@ -1159,6 +1161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0916-word-subsets](https://github.com/saimanupadala/leetcode-problems-/tree/master/0916-word-subsets) |
 | [0918-maximum-sum-circular-subarray](https://github.com/saimanupadala/leetcode-problems-/tree/master/0918-maximum-sum-circular-subarray) |
 | [0922-sort-array-by-parity-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0922-sort-array-by-parity-ii) |
+| [0923-3sum-with-multiplicity](https://github.com/saimanupadala/leetcode-problems-/tree/master/0923-3sum-with-multiplicity) |
 ## Greedy
 |  |
 | ------- |
@@ -1335,6 +1338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0910-smallest-range-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0910-smallest-range-ii) |
 | [0912-sort-an-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0912-sort-an-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0922-sort-array-by-parity-ii) |
+| [0923-3sum-with-multiplicity](https://github.com/saimanupadala/leetcode-problems-/tree/master/0923-3sum-with-multiplicity) |
 ## Backtracking
 |  |
 | ------- |
@@ -2368,6 +2372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0884-uncommon-words-from-two-sentences](https://github.com/saimanupadala/leetcode-problems-/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0900-rle-iterator](https://github.com/saimanupadala/leetcode-problems-/tree/master/0900-rle-iterator) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/saimanupadala/leetcode-problems-/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [0923-3sum-with-multiplicity](https://github.com/saimanupadala/leetcode-problems-/tree/master/0923-3sum-with-multiplicity) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
