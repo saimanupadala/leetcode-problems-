@@ -568,6 +568,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0913-cat-and-mouse](https://github.com/saimanupadala/leetcode-problems-/tree/master/0913-cat-and-mouse) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/saimanupadala/leetcode-problems-/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0920-number-of-music-playlists](https://github.com/saimanupadala/leetcode-problems-/tree/master/0920-number-of-music-playlists) |
+| [0927-three-equal-parts](https://github.com/saimanupadala/leetcode-problems-/tree/master/0927-three-equal-parts) |
 ## String Matching
 |  |
 | ------- |
@@ -1168,6 +1169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0922-sort-array-by-parity-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0922-sort-array-by-parity-ii) |
 | [0923-3sum-with-multiplicity](https://github.com/saimanupadala/leetcode-problems-/tree/master/0923-3sum-with-multiplicity) |
 | [0924-minimize-malware-spread](https://github.com/saimanupadala/leetcode-problems-/tree/master/0924-minimize-malware-spread) |
+| [0927-three-equal-parts](https://github.com/saimanupadala/leetcode-problems-/tree/master/0927-three-equal-parts) |
 ## Greedy
 |  |
 | ------- |
