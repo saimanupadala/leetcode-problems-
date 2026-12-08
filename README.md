@@ -810,6 +810,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0916-word-subsets](https://github.com/saimanupadala/leetcode-problems-/tree/master/0916-word-subsets) |
 | [0923-3sum-with-multiplicity](https://github.com/saimanupadala/leetcode-problems-/tree/master/0923-3sum-with-multiplicity) |
 | [0924-minimize-malware-spread](https://github.com/saimanupadala/leetcode-problems-/tree/master/0924-minimize-malware-spread) |
+| [0928-minimize-malware-spread-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0928-minimize-malware-spread-ii) |
 ## Array
 |  |
 | ------- |
@@ -1170,6 +1171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0923-3sum-with-multiplicity](https://github.com/saimanupadala/leetcode-problems-/tree/master/0923-3sum-with-multiplicity) |
 | [0924-minimize-malware-spread](https://github.com/saimanupadala/leetcode-problems-/tree/master/0924-minimize-malware-spread) |
 | [0927-three-equal-parts](https://github.com/saimanupadala/leetcode-problems-/tree/master/0927-three-equal-parts) |
+| [0928-minimize-malware-spread-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0928-minimize-malware-spread-ii) |
 ## Greedy
 |  |
 | ------- |
@@ -1909,6 +1911,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0886-possible-bipartition](https://github.com/saimanupadala/leetcode-problems-/tree/master/0886-possible-bipartition) |
 | [0897-increasing-order-search-tree](https://github.com/saimanupadala/leetcode-problems-/tree/master/0897-increasing-order-search-tree) |
 | [0924-minimize-malware-spread](https://github.com/saimanupadala/leetcode-problems-/tree/master/0924-minimize-malware-spread) |
+| [0928-minimize-malware-spread-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0928-minimize-malware-spread-ii) |
 ## Tree
 |  |
 | ------- |
@@ -2180,6 +2183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0909-snakes-and-ladders](https://github.com/saimanupadala/leetcode-problems-/tree/master/0909-snakes-and-ladders) |
 | [0919-complete-binary-tree-inserter](https://github.com/saimanupadala/leetcode-problems-/tree/master/0919-complete-binary-tree-inserter) |
 | [0924-minimize-malware-spread](https://github.com/saimanupadala/leetcode-problems-/tree/master/0924-minimize-malware-spread) |
+| [0928-minimize-malware-spread-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0928-minimize-malware-spread-ii) |
 ## DP on Trees
 |  |
 | ------- |
@@ -2228,6 +2232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0839-similar-string-groups](https://github.com/saimanupadala/leetcode-problems-/tree/master/0839-similar-string-groups) |
 | [0886-possible-bipartition](https://github.com/saimanupadala/leetcode-problems-/tree/master/0886-possible-bipartition) |
 | [0924-minimize-malware-spread](https://github.com/saimanupadala/leetcode-problems-/tree/master/0924-minimize-malware-spread) |
+| [0928-minimize-malware-spread-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0928-minimize-malware-spread-ii) |
 ## Graph Theory
 |  |
 | ------- |
@@ -2256,6 +2261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0886-possible-bipartition](https://github.com/saimanupadala/leetcode-problems-/tree/master/0886-possible-bipartition) |
 | [0913-cat-and-mouse](https://github.com/saimanupadala/leetcode-problems-/tree/master/0913-cat-and-mouse) |
 | [0924-minimize-malware-spread](https://github.com/saimanupadala/leetcode-problems-/tree/master/0924-minimize-malware-spread) |
+| [0928-minimize-malware-spread-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0928-minimize-malware-spread-ii) |
 ## Brute-Force Search
 |  |
 | ------- |
