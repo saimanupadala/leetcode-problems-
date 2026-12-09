@@ -282,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0925-long-pressed-name](https://github.com/saimanupadala/leetcode-problems-/tree/master/0925-long-pressed-name) |
 | [0926-flip-string-to-monotone-increasing](https://github.com/saimanupadala/leetcode-problems-/tree/master/0926-flip-string-to-monotone-increasing) |
 | [0929-unique-email-addresses](https://github.com/saimanupadala/leetcode-problems-/tree/master/0929-unique-email-addresses) |
+| [0936-stamping-the-sequence](https://github.com/saimanupadala/leetcode-problems-/tree/master/0936-stamping-the-sequence) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -1244,6 +1245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/saimanupadala/leetcode-problems-/tree/master/0881-boats-to-save-people) |
 | [0910-smallest-range-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0910-smallest-range-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/saimanupadala/leetcode-problems-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0936-stamping-the-sequence](https://github.com/saimanupadala/leetcode-problems-/tree/master/0936-stamping-the-sequence) |
 ## Trie
 |  |
 | ------- |
@@ -1508,6 +1510,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0901-online-stock-span](https://github.com/saimanupadala/leetcode-problems-/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/saimanupadala/leetcode-problems-/tree/master/0907-sum-of-subarray-minimums) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/saimanupadala/leetcode-problems-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0936-stamping-the-sequence](https://github.com/saimanupadala/leetcode-problems-/tree/master/0936-stamping-the-sequence) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -2635,6 +2638,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/saimanupadala/leetcode-problems-/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0918-maximum-sum-circular-subarray](https://github.com/saimanupadala/leetcode-problems-/tree/master/0918-maximum-sum-circular-subarray) |
 | [0933-number-of-recent-calls](https://github.com/saimanupadala/leetcode-problems-/tree/master/0933-number-of-recent-calls) |
+| [0936-stamping-the-sequence](https://github.com/saimanupadala/leetcode-problems-/tree/master/0936-stamping-the-sequence) |
 ## Binary Lifting
 |  |
 | ------- |
