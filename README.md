@@ -1181,6 +1181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/saimanupadala/leetcode-problems-/tree/master/0930-binary-subarrays-with-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/saimanupadala/leetcode-problems-/tree/master/0931-minimum-falling-path-sum) |
 | [0932-beautiful-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0932-beautiful-array) |
+| [0934-shortest-bridge](https://github.com/saimanupadala/leetcode-problems-/tree/master/0934-shortest-bridge) |
 ## Greedy
 |  |
 | ------- |
@@ -1742,6 +1743,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0892-surface-area-of-3d-shapes](https://github.com/saimanupadala/leetcode-problems-/tree/master/0892-surface-area-of-3d-shapes) |
 | [0909-snakes-and-ladders](https://github.com/saimanupadala/leetcode-problems-/tree/master/0909-snakes-and-ladders) |
 | [0931-minimum-falling-path-sum](https://github.com/saimanupadala/leetcode-problems-/tree/master/0931-minimum-falling-path-sum) |
+| [0934-shortest-bridge](https://github.com/saimanupadala/leetcode-problems-/tree/master/0934-shortest-bridge) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -1924,6 +1926,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0897-increasing-order-search-tree](https://github.com/saimanupadala/leetcode-problems-/tree/master/0897-increasing-order-search-tree) |
 | [0924-minimize-malware-spread](https://github.com/saimanupadala/leetcode-problems-/tree/master/0924-minimize-malware-spread) |
 | [0928-minimize-malware-spread-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0928-minimize-malware-spread-ii) |
+| [0934-shortest-bridge](https://github.com/saimanupadala/leetcode-problems-/tree/master/0934-shortest-bridge) |
 ## Tree
 |  |
 | ------- |
@@ -2196,6 +2199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0919-complete-binary-tree-inserter](https://github.com/saimanupadala/leetcode-problems-/tree/master/0919-complete-binary-tree-inserter) |
 | [0924-minimize-malware-spread](https://github.com/saimanupadala/leetcode-problems-/tree/master/0924-minimize-malware-spread) |
 | [0928-minimize-malware-spread-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0928-minimize-malware-spread-ii) |
+| [0934-shortest-bridge](https://github.com/saimanupadala/leetcode-problems-/tree/master/0934-shortest-bridge) |
 ## DP on Trees
 |  |
 | ------- |
