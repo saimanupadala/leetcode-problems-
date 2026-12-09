@@ -571,6 +571,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/saimanupadala/leetcode-problems-/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0920-number-of-music-playlists](https://github.com/saimanupadala/leetcode-problems-/tree/master/0920-number-of-music-playlists) |
 | [0927-three-equal-parts](https://github.com/saimanupadala/leetcode-problems-/tree/master/0927-three-equal-parts) |
+| [0932-beautiful-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0932-beautiful-array) |
 ## String Matching
 |  |
 | ------- |
@@ -1179,6 +1180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0929-unique-email-addresses](https://github.com/saimanupadala/leetcode-problems-/tree/master/0929-unique-email-addresses) |
 | [0930-binary-subarrays-with-sum](https://github.com/saimanupadala/leetcode-problems-/tree/master/0930-binary-subarrays-with-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/saimanupadala/leetcode-problems-/tree/master/0931-minimum-falling-path-sum) |
+| [0932-beautiful-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0932-beautiful-array) |
 ## Greedy
 |  |
 | ------- |
@@ -1535,6 +1537,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/saimanupadala/leetcode-problems-/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0912-sort-an-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/saimanupadala/leetcode-problems-/tree/master/0918-maximum-sum-circular-subarray) |
+| [0932-beautiful-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0932-beautiful-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
