@@ -427,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0920-number-of-music-playlists](https://github.com/saimanupadala/leetcode-problems-/tree/master/0920-number-of-music-playlists) |
 | [0926-flip-string-to-monotone-increasing](https://github.com/saimanupadala/leetcode-problems-/tree/master/0926-flip-string-to-monotone-increasing) |
 | [0931-minimum-falling-path-sum](https://github.com/saimanupadala/leetcode-problems-/tree/master/0931-minimum-falling-path-sum) |
+| [0935-knight-dialer](https://github.com/saimanupadala/leetcode-problems-/tree/master/0935-knight-dialer) |
 ## Math
 |  |
 | ------- |
