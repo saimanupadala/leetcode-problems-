@@ -284,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0929-unique-email-addresses](https://github.com/saimanupadala/leetcode-problems-/tree/master/0929-unique-email-addresses) |
 | [0936-stamping-the-sequence](https://github.com/saimanupadala/leetcode-problems-/tree/master/0936-stamping-the-sequence) |
 | [0937-reorder-data-in-log-files](https://github.com/saimanupadala/leetcode-problems-/tree/master/0937-reorder-data-in-log-files) |
+| [0940-distinct-subsequences-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0940-distinct-subsequences-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -430,6 +431,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0926-flip-string-to-monotone-increasing](https://github.com/saimanupadala/leetcode-problems-/tree/master/0926-flip-string-to-monotone-increasing) |
 | [0931-minimum-falling-path-sum](https://github.com/saimanupadala/leetcode-problems-/tree/master/0931-minimum-falling-path-sum) |
 | [0935-knight-dialer](https://github.com/saimanupadala/leetcode-problems-/tree/master/0935-knight-dialer) |
+| [0940-distinct-subsequences-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0940-distinct-subsequences-ii) |
 ## Math
 |  |
 | ------- |
