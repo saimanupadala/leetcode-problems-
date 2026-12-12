@@ -1191,6 +1191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0934-shortest-bridge](https://github.com/saimanupadala/leetcode-problems-/tree/master/0934-shortest-bridge) |
 | [0937-reorder-data-in-log-files](https://github.com/saimanupadala/leetcode-problems-/tree/master/0937-reorder-data-in-log-files) |
 | [0939-minimum-area-rectangle](https://github.com/saimanupadala/leetcode-problems-/tree/master/0939-minimum-area-rectangle) |
+| [0941-valid-mountain-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0941-valid-mountain-array) |
 ## Greedy
 |  |
 | ------- |
