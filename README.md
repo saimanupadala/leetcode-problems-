@@ -829,6 +829,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0929-unique-email-addresses](https://github.com/saimanupadala/leetcode-problems-/tree/master/0929-unique-email-addresses) |
 | [0930-binary-subarrays-with-sum](https://github.com/saimanupadala/leetcode-problems-/tree/master/0930-binary-subarrays-with-sum) |
 | [0939-minimum-area-rectangle](https://github.com/saimanupadala/leetcode-problems-/tree/master/0939-minimum-area-rectangle) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/saimanupadala/leetcode-problems-/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 ## Array
 |  |
 | ------- |
@@ -1958,6 +1959,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0928-minimize-malware-spread-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0928-minimize-malware-spread-ii) |
 | [0934-shortest-bridge](https://github.com/saimanupadala/leetcode-problems-/tree/master/0934-shortest-bridge) |
 | [0938-range-sum-of-bst](https://github.com/saimanupadala/leetcode-problems-/tree/master/0938-range-sum-of-bst) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/saimanupadala/leetcode-problems-/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 ## Tree
 |  |
 | ------- |
@@ -2283,6 +2285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0886-possible-bipartition](https://github.com/saimanupadala/leetcode-problems-/tree/master/0886-possible-bipartition) |
 | [0924-minimize-malware-spread](https://github.com/saimanupadala/leetcode-problems-/tree/master/0924-minimize-malware-spread) |
 | [0928-minimize-malware-spread-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0928-minimize-malware-spread-ii) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/saimanupadala/leetcode-problems-/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 ## Graph Theory
 |  |
 | ------- |
@@ -2312,6 +2315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0913-cat-and-mouse](https://github.com/saimanupadala/leetcode-problems-/tree/master/0913-cat-and-mouse) |
 | [0924-minimize-malware-spread](https://github.com/saimanupadala/leetcode-problems-/tree/master/0924-minimize-malware-spread) |
 | [0928-minimize-malware-spread-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0928-minimize-malware-spread-ii) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/saimanupadala/leetcode-problems-/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 ## Brute-Force Search
 |  |
 | ------- |
@@ -2956,6 +2960,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/saimanupadala/leetcode-problems-/tree/master/0785-is-graph-bipartite) |
 | [0886-possible-bipartition](https://github.com/saimanupadala/leetcode-problems-/tree/master/0886-possible-bipartition) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/saimanupadala/leetcode-problems-/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 ## Kosaraju's Algorithm
 |  |
 | ------- |
