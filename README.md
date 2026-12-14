@@ -288,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0940-distinct-subsequences-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0940-distinct-subsequences-ii) |
 | [0942-di-string-match](https://github.com/saimanupadala/leetcode-problems-/tree/master/0942-di-string-match) |
 | [0943-find-the-shortest-superstring](https://github.com/saimanupadala/leetcode-problems-/tree/master/0943-find-the-shortest-superstring) |
+| [0944-delete-columns-to-make-sorted](https://github.com/saimanupadala/leetcode-problems-/tree/master/0944-delete-columns-to-make-sorted) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -1199,6 +1200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0941-valid-mountain-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0941-valid-mountain-array) |
 | [0942-di-string-match](https://github.com/saimanupadala/leetcode-problems-/tree/master/0942-di-string-match) |
 | [0943-find-the-shortest-superstring](https://github.com/saimanupadala/leetcode-problems-/tree/master/0943-find-the-shortest-superstring) |
+| [0944-delete-columns-to-make-sorted](https://github.com/saimanupadala/leetcode-problems-/tree/master/0944-delete-columns-to-make-sorted) |
 ## Greedy
 |  |
 | ------- |
@@ -2770,6 +2772,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0354-russian-doll-envelopes](https://github.com/saimanupadala/leetcode-problems-/tree/master/0354-russian-doll-envelopes) |
 | [0646-maximum-length-of-pair-chain](https://github.com/saimanupadala/leetcode-problems-/tree/master/0646-maximum-length-of-pair-chain) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/saimanupadala/leetcode-problems-/tree/master/0673-number-of-longest-increasing-subsequence) |
+| [0944-delete-columns-to-make-sorted](https://github.com/saimanupadala/leetcode-problems-/tree/master/0944-delete-columns-to-make-sorted) |
 ## Sqrt Decomposition
 |  |
 | ------- |
