@@ -1202,6 +1202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0943-find-the-shortest-superstring](https://github.com/saimanupadala/leetcode-problems-/tree/master/0943-find-the-shortest-superstring) |
 | [0944-delete-columns-to-make-sorted](https://github.com/saimanupadala/leetcode-problems-/tree/master/0944-delete-columns-to-make-sorted) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/saimanupadala/leetcode-problems-/tree/master/0945-minimum-increment-to-make-array-unique) |
+| [0946-validate-stack-sequences](https://github.com/saimanupadala/leetcode-problems-/tree/master/0946-validate-stack-sequences) |
 ## Greedy
 |  |
 | ------- |
@@ -1534,6 +1535,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0907-sum-of-subarray-minimums](https://github.com/saimanupadala/leetcode-problems-/tree/master/0907-sum-of-subarray-minimums) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/saimanupadala/leetcode-problems-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0936-stamping-the-sequence](https://github.com/saimanupadala/leetcode-problems-/tree/master/0936-stamping-the-sequence) |
+| [0946-validate-stack-sequences](https://github.com/saimanupadala/leetcode-problems-/tree/master/0946-validate-stack-sequences) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -1818,6 +1820,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/saimanupadala/leetcode-problems-/tree/master/0867-transpose-matrix) |
 | [0874-walking-robot-simulation](https://github.com/saimanupadala/leetcode-problems-/tree/master/0874-walking-robot-simulation) |
 | [0885-spiral-matrix-iii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0885-spiral-matrix-iii) |
+| [0946-validate-stack-sequences](https://github.com/saimanupadala/leetcode-problems-/tree/master/0946-validate-stack-sequences) |
 ## Combinatorics
 |  |
 | ------- |
