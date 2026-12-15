@@ -290,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0942-di-string-match](https://github.com/saimanupadala/leetcode-problems-/tree/master/0942-di-string-match) |
 | [0943-find-the-shortest-superstring](https://github.com/saimanupadala/leetcode-problems-/tree/master/0943-find-the-shortest-superstring) |
 | [0944-delete-columns-to-make-sorted](https://github.com/saimanupadala/leetcode-problems-/tree/master/0944-delete-columns-to-make-sorted) |
+| [0949-largest-time-for-given-digits](https://github.com/saimanupadala/leetcode-problems-/tree/master/0949-largest-time-for-given-digits) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -1206,6 +1207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0945-minimum-increment-to-make-array-unique](https://github.com/saimanupadala/leetcode-problems-/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0946-validate-stack-sequences](https://github.com/saimanupadala/leetcode-problems-/tree/master/0946-validate-stack-sequences) |
 | [0948-bag-of-tokens](https://github.com/saimanupadala/leetcode-problems-/tree/master/0948-bag-of-tokens) |
+| [0949-largest-time-for-given-digits](https://github.com/saimanupadala/leetcode-problems-/tree/master/0949-largest-time-for-given-digits) |
 ## Greedy
 |  |
 | ------- |
@@ -1436,6 +1438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0797-all-paths-from-source-to-target](https://github.com/saimanupadala/leetcode-problems-/tree/master/0797-all-paths-from-source-to-target) |
 | [0816-ambiguous-coordinates](https://github.com/saimanupadala/leetcode-problems-/tree/master/0816-ambiguous-coordinates) |
 | [0842-split-array-into-fibonacci-sequence](https://github.com/saimanupadala/leetcode-problems-/tree/master/0842-split-array-into-fibonacci-sequence) |
+| [0949-largest-time-for-given-digits](https://github.com/saimanupadala/leetcode-problems-/tree/master/0949-largest-time-for-given-digits) |
 ## Linked List
 |  |
 | ------- |
@@ -2538,6 +2541,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0845-longest-mountain-in-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0845-longest-mountain-in-array) |
 | [0869-reordered-power-of-2](https://github.com/saimanupadala/leetcode-problems-/tree/master/0869-reordered-power-of-2) |
 | [0906-super-palindromes](https://github.com/saimanupadala/leetcode-problems-/tree/master/0906-super-palindromes) |
+| [0949-largest-time-for-given-digits](https://github.com/saimanupadala/leetcode-problems-/tree/master/0949-largest-time-for-given-digits) |
 ## Number Theory
 |  |
 | ------- |
