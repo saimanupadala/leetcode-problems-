@@ -585,6 +585,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0927-three-equal-parts](https://github.com/saimanupadala/leetcode-problems-/tree/master/0927-three-equal-parts) |
 | [0932-beautiful-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0932-beautiful-array) |
 | [0939-minimum-area-rectangle](https://github.com/saimanupadala/leetcode-problems-/tree/master/0939-minimum-area-rectangle) |
+| [0952-largest-component-size-by-common-factor](https://github.com/saimanupadala/leetcode-problems-/tree/master/0952-largest-component-size-by-common-factor) |
 ## String Matching
 |  |
 | ------- |
@@ -832,6 +833,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/saimanupadala/leetcode-problems-/tree/master/0930-binary-subarrays-with-sum) |
 | [0939-minimum-area-rectangle](https://github.com/saimanupadala/leetcode-problems-/tree/master/0939-minimum-area-rectangle) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/saimanupadala/leetcode-problems-/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [0952-largest-component-size-by-common-factor](https://github.com/saimanupadala/leetcode-problems-/tree/master/0952-largest-component-size-by-common-factor) |
 ## Array
 |  |
 | ------- |
@@ -1209,6 +1211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0948-bag-of-tokens](https://github.com/saimanupadala/leetcode-problems-/tree/master/0948-bag-of-tokens) |
 | [0949-largest-time-for-given-digits](https://github.com/saimanupadala/leetcode-problems-/tree/master/0949-largest-time-for-given-digits) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/saimanupadala/leetcode-problems-/tree/master/0950-reveal-cards-in-increasing-order) |
+| [0952-largest-component-size-by-common-factor](https://github.com/saimanupadala/leetcode-problems-/tree/master/0952-largest-component-size-by-common-factor) |
 ## Greedy
 |  |
 | ------- |
@@ -2299,6 +2302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0924-minimize-malware-spread](https://github.com/saimanupadala/leetcode-problems-/tree/master/0924-minimize-malware-spread) |
 | [0928-minimize-malware-spread-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0928-minimize-malware-spread-ii) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/saimanupadala/leetcode-problems-/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [0952-largest-component-size-by-common-factor](https://github.com/saimanupadala/leetcode-problems-/tree/master/0952-largest-component-size-by-common-factor) |
 ## Graph Theory
 |  |
 | ------- |
@@ -2556,6 +2560,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0858-mirror-reflection](https://github.com/saimanupadala/leetcode-problems-/tree/master/0858-mirror-reflection) |
 | [0866-prime-palindrome](https://github.com/saimanupadala/leetcode-problems-/tree/master/0866-prime-palindrome) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/saimanupadala/leetcode-problems-/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [0952-largest-component-size-by-common-factor](https://github.com/saimanupadala/leetcode-problems-/tree/master/0952-largest-component-size-by-common-factor) |
 ## Primality Test
 |  |
 | ------- |
@@ -3013,4 +3018,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0943-find-the-shortest-superstring](https://github.com/saimanupadala/leetcode-problems-/tree/master/0943-find-the-shortest-superstring) |
+## Prime Factorization
+|  |
+| ------- |
+| [0952-largest-component-size-by-common-factor](https://github.com/saimanupadala/leetcode-problems-/tree/master/0952-largest-component-size-by-common-factor) |
 <!---LeetCode Topics End-->
