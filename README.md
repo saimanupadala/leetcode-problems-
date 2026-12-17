@@ -836,6 +836,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/saimanupadala/leetcode-problems-/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0952-largest-component-size-by-common-factor](https://github.com/saimanupadala/leetcode-problems-/tree/master/0952-largest-component-size-by-common-factor) |
 | [0953-verifying-an-alien-dictionary](https://github.com/saimanupadala/leetcode-problems-/tree/master/0953-verifying-an-alien-dictionary) |
+| [0954-array-of-doubled-pairs](https://github.com/saimanupadala/leetcode-problems-/tree/master/0954-array-of-doubled-pairs) |
 ## Array
 |  |
 | ------- |
@@ -1215,6 +1216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0950-reveal-cards-in-increasing-order](https://github.com/saimanupadala/leetcode-problems-/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0952-largest-component-size-by-common-factor](https://github.com/saimanupadala/leetcode-problems-/tree/master/0952-largest-component-size-by-common-factor) |
 | [0953-verifying-an-alien-dictionary](https://github.com/saimanupadala/leetcode-problems-/tree/master/0953-verifying-an-alien-dictionary) |
+| [0954-array-of-doubled-pairs](https://github.com/saimanupadala/leetcode-problems-/tree/master/0954-array-of-doubled-pairs) |
 ## Greedy
 |  |
 | ------- |
@@ -1280,6 +1282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0942-di-string-match](https://github.com/saimanupadala/leetcode-problems-/tree/master/0942-di-string-match) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/saimanupadala/leetcode-problems-/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0948-bag-of-tokens](https://github.com/saimanupadala/leetcode-problems-/tree/master/0948-bag-of-tokens) |
+| [0954-array-of-doubled-pairs](https://github.com/saimanupadala/leetcode-problems-/tree/master/0954-array-of-doubled-pairs) |
 ## Trie
 |  |
 | ------- |
@@ -1401,6 +1404,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0945-minimum-increment-to-make-array-unique](https://github.com/saimanupadala/leetcode-problems-/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0948-bag-of-tokens](https://github.com/saimanupadala/leetcode-problems-/tree/master/0948-bag-of-tokens) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/saimanupadala/leetcode-problems-/tree/master/0950-reveal-cards-in-increasing-order) |
+| [0954-array-of-doubled-pairs](https://github.com/saimanupadala/leetcode-problems-/tree/master/0954-array-of-doubled-pairs) |
 ## Backtracking
 |  |
 | ------- |
