@@ -441,6 +441,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0935-knight-dialer](https://github.com/saimanupadala/leetcode-problems-/tree/master/0935-knight-dialer) |
 | [0940-distinct-subsequences-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0940-distinct-subsequences-ii) |
 | [0943-find-the-shortest-superstring](https://github.com/saimanupadala/leetcode-problems-/tree/master/0943-find-the-shortest-superstring) |
+| [0956-tallest-billboard](https://github.com/saimanupadala/leetcode-problems-/tree/master/0956-tallest-billboard) |
 ## Math
 |  |
 | ------- |
@@ -1219,6 +1220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0953-verifying-an-alien-dictionary](https://github.com/saimanupadala/leetcode-problems-/tree/master/0953-verifying-an-alien-dictionary) |
 | [0954-array-of-doubled-pairs](https://github.com/saimanupadala/leetcode-problems-/tree/master/0954-array-of-doubled-pairs) |
 | [0955-delete-columns-to-make-sorted-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0955-delete-columns-to-make-sorted-ii) |
+| [0956-tallest-billboard](https://github.com/saimanupadala/leetcode-problems-/tree/master/0956-tallest-billboard) |
 ## Greedy
 |  |
 | ------- |
@@ -2756,6 +2758,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0518-coin-change-ii) |
 | [0638-shopping-offers](https://github.com/saimanupadala/leetcode-problems-/tree/master/0638-shopping-offers) |
 | [0879-profitable-schemes](https://github.com/saimanupadala/leetcode-problems-/tree/master/0879-profitable-schemes) |
+| [0956-tallest-billboard](https://github.com/saimanupadala/leetcode-problems-/tree/master/0956-tallest-billboard) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -2904,6 +2907,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0474-ones-and-zeroes](https://github.com/saimanupadala/leetcode-problems-/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/saimanupadala/leetcode-problems-/tree/master/0494-target-sum) |
 | [0879-profitable-schemes](https://github.com/saimanupadala/leetcode-problems-/tree/master/0879-profitable-schemes) |
+| [0956-tallest-billboard](https://github.com/saimanupadala/leetcode-problems-/tree/master/0956-tallest-billboard) |
 ## Quicksort
 |  |
 | ------- |
@@ -3003,6 +3007,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0805-split-array-with-same-average](https://github.com/saimanupadala/leetcode-problems-/tree/master/0805-split-array-with-same-average) |
+| [0956-tallest-billboard](https://github.com/saimanupadala/leetcode-problems-/tree/master/0956-tallest-billboard) |
 ## Ternary Search
 |  |
 | ------- |
