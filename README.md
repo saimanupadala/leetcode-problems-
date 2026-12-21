@@ -292,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0944-delete-columns-to-make-sorted](https://github.com/saimanupadala/leetcode-problems-/tree/master/0944-delete-columns-to-make-sorted) |
 | [0949-largest-time-for-given-digits](https://github.com/saimanupadala/leetcode-problems-/tree/master/0949-largest-time-for-given-digits) |
 | [0953-verifying-an-alien-dictionary](https://github.com/saimanupadala/leetcode-problems-/tree/master/0953-verifying-an-alien-dictionary) |
+| [0955-delete-columns-to-make-sorted-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0955-delete-columns-to-make-sorted-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -1217,6 +1218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0952-largest-component-size-by-common-factor](https://github.com/saimanupadala/leetcode-problems-/tree/master/0952-largest-component-size-by-common-factor) |
 | [0953-verifying-an-alien-dictionary](https://github.com/saimanupadala/leetcode-problems-/tree/master/0953-verifying-an-alien-dictionary) |
 | [0954-array-of-doubled-pairs](https://github.com/saimanupadala/leetcode-problems-/tree/master/0954-array-of-doubled-pairs) |
+| [0955-delete-columns-to-make-sorted-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0955-delete-columns-to-make-sorted-ii) |
 ## Greedy
 |  |
 | ------- |
@@ -1283,6 +1285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0945-minimum-increment-to-make-array-unique](https://github.com/saimanupadala/leetcode-problems-/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0948-bag-of-tokens](https://github.com/saimanupadala/leetcode-problems-/tree/master/0948-bag-of-tokens) |
 | [0954-array-of-doubled-pairs](https://github.com/saimanupadala/leetcode-problems-/tree/master/0954-array-of-doubled-pairs) |
+| [0955-delete-columns-to-make-sorted-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0955-delete-columns-to-make-sorted-ii) |
 ## Trie
 |  |
 | ------- |
