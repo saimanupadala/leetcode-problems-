@@ -589,6 +589,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0932-beautiful-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0932-beautiful-array) |
 | [0939-minimum-area-rectangle](https://github.com/saimanupadala/leetcode-problems-/tree/master/0939-minimum-area-rectangle) |
 | [0952-largest-component-size-by-common-factor](https://github.com/saimanupadala/leetcode-problems-/tree/master/0952-largest-component-size-by-common-factor) |
+| [0957-prison-cells-after-n-days](https://github.com/saimanupadala/leetcode-problems-/tree/master/0957-prison-cells-after-n-days) |
 ## String Matching
 |  |
 | ------- |
@@ -652,6 +653,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0868-binary-gap](https://github.com/saimanupadala/leetcode-problems-/tree/master/0868-binary-gap) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/saimanupadala/leetcode-problems-/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0943-find-the-shortest-superstring](https://github.com/saimanupadala/leetcode-problems-/tree/master/0943-find-the-shortest-superstring) |
+| [0957-prison-cells-after-n-days](https://github.com/saimanupadala/leetcode-problems-/tree/master/0957-prison-cells-after-n-days) |
 ## Recursion
 |  |
 | ------- |
@@ -839,6 +841,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0952-largest-component-size-by-common-factor](https://github.com/saimanupadala/leetcode-problems-/tree/master/0952-largest-component-size-by-common-factor) |
 | [0953-verifying-an-alien-dictionary](https://github.com/saimanupadala/leetcode-problems-/tree/master/0953-verifying-an-alien-dictionary) |
 | [0954-array-of-doubled-pairs](https://github.com/saimanupadala/leetcode-problems-/tree/master/0954-array-of-doubled-pairs) |
+| [0957-prison-cells-after-n-days](https://github.com/saimanupadala/leetcode-problems-/tree/master/0957-prison-cells-after-n-days) |
 ## Array
 |  |
 | ------- |
@@ -1221,6 +1224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0954-array-of-doubled-pairs](https://github.com/saimanupadala/leetcode-problems-/tree/master/0954-array-of-doubled-pairs) |
 | [0955-delete-columns-to-make-sorted-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0955-delete-columns-to-make-sorted-ii) |
 | [0956-tallest-billboard](https://github.com/saimanupadala/leetcode-problems-/tree/master/0956-tallest-billboard) |
+| [0957-prison-cells-after-n-days](https://github.com/saimanupadala/leetcode-problems-/tree/master/0957-prison-cells-after-n-days) |
 ## Greedy
 |  |
 | ------- |
@@ -2291,6 +2295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/saimanupadala/leetcode-problems-/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/saimanupadala/leetcode-problems-/tree/master/0287-find-the-duplicate-number) |
 | [0457-circular-array-loop](https://github.com/saimanupadala/leetcode-problems-/tree/master/0457-circular-array-loop) |
+| [0957-prison-cells-after-n-days](https://github.com/saimanupadala/leetcode-problems-/tree/master/0957-prison-cells-after-n-days) |
 ## Union-Find
 |  |
 | ------- |
