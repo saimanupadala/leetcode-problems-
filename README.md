@@ -845,6 +845,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0954-array-of-doubled-pairs](https://github.com/saimanupadala/leetcode-problems-/tree/master/0954-array-of-doubled-pairs) |
 | [0957-prison-cells-after-n-days](https://github.com/saimanupadala/leetcode-problems-/tree/master/0957-prison-cells-after-n-days) |
 | [0959-regions-cut-by-slashes](https://github.com/saimanupadala/leetcode-problems-/tree/master/0959-regions-cut-by-slashes) |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0961-n-repeated-element-in-size-2n-array) |
 ## Array
 |  |
 | ------- |
@@ -1230,6 +1231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0957-prison-cells-after-n-days](https://github.com/saimanupadala/leetcode-problems-/tree/master/0957-prison-cells-after-n-days) |
 | [0959-regions-cut-by-slashes](https://github.com/saimanupadala/leetcode-problems-/tree/master/0959-regions-cut-by-slashes) |
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0960-delete-columns-to-make-sorted-iii) |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0961-n-repeated-element-in-size-2n-array) |
 ## Greedy
 |  |
 | ------- |
@@ -2472,6 +2474,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0164-maximum-gap](https://github.com/saimanupadala/leetcode-problems-/tree/master/0164-maximum-gap) |
 | [0287-find-the-duplicate-number](https://github.com/saimanupadala/leetcode-problems-/tree/master/0287-find-the-duplicate-number) |
 | [0523-continuous-subarray-sum](https://github.com/saimanupadala/leetcode-problems-/tree/master/0523-continuous-subarray-sum) |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0961-n-repeated-element-in-size-2n-array) |
 ## Counting
 |  |
 | ------- |
