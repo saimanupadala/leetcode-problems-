@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0925-long-pressed-name](https://github.com/saimanupadala/leetcode-problems-/tree/master/0925-long-pressed-name) |
 | [0942-di-string-match](https://github.com/saimanupadala/leetcode-problems-/tree/master/0942-di-string-match) |
 | [0948-bag-of-tokens](https://github.com/saimanupadala/leetcode-problems-/tree/master/0948-bag-of-tokens) |
+| [0962-maximum-width-ramp](https://github.com/saimanupadala/leetcode-problems-/tree/master/0962-maximum-width-ramp) |
 ## String
 |  |
 | ------- |
@@ -1232,6 +1233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0959-regions-cut-by-slashes](https://github.com/saimanupadala/leetcode-problems-/tree/master/0959-regions-cut-by-slashes) |
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0960-delete-columns-to-make-sorted-iii) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0961-n-repeated-element-in-size-2n-array) |
+| [0962-maximum-width-ramp](https://github.com/saimanupadala/leetcode-problems-/tree/master/0962-maximum-width-ramp) |
 ## Greedy
 |  |
 | ------- |
@@ -1572,6 +1574,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/saimanupadala/leetcode-problems-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0936-stamping-the-sequence](https://github.com/saimanupadala/leetcode-problems-/tree/master/0936-stamping-the-sequence) |
 | [0946-validate-stack-sequences](https://github.com/saimanupadala/leetcode-problems-/tree/master/0946-validate-stack-sequences) |
+| [0962-maximum-width-ramp](https://github.com/saimanupadala/leetcode-problems-/tree/master/0962-maximum-width-ramp) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -1830,6 +1833,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0853-car-fleet](https://github.com/saimanupadala/leetcode-problems-/tree/master/0853-car-fleet) |
 | [0901-online-stock-span](https://github.com/saimanupadala/leetcode-problems-/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/saimanupadala/leetcode-problems-/tree/master/0907-sum-of-subarray-minimums) |
+| [0962-maximum-width-ramp](https://github.com/saimanupadala/leetcode-problems-/tree/master/0962-maximum-width-ramp) |
 ## Simulation
 |  |
 | ------- |
