@@ -445,6 +445,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0943-find-the-shortest-superstring](https://github.com/saimanupadala/leetcode-problems-/tree/master/0943-find-the-shortest-superstring) |
 | [0956-tallest-billboard](https://github.com/saimanupadala/leetcode-problems-/tree/master/0956-tallest-billboard) |
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0960-delete-columns-to-make-sorted-iii) |
+| [0964-least-operators-to-express-number](https://github.com/saimanupadala/leetcode-problems-/tree/master/0964-least-operators-to-express-number) |
 ## Math
 |  |
 | ------- |
@@ -594,6 +595,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0952-largest-component-size-by-common-factor](https://github.com/saimanupadala/leetcode-problems-/tree/master/0952-largest-component-size-by-common-factor) |
 | [0957-prison-cells-after-n-days](https://github.com/saimanupadala/leetcode-problems-/tree/master/0957-prison-cells-after-n-days) |
 | [0963-minimum-area-rectangle-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0963-minimum-area-rectangle-ii) |
+| [0964-least-operators-to-express-number](https://github.com/saimanupadala/leetcode-problems-/tree/master/0964-least-operators-to-express-number) |
 ## String Matching
 |  |
 | ------- |
@@ -1891,6 +1893,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0773-sliding-puzzle](https://github.com/saimanupadala/leetcode-problems-/tree/master/0773-sliding-puzzle) |
 | [0894-all-possible-full-binary-trees](https://github.com/saimanupadala/leetcode-problems-/tree/master/0894-all-possible-full-binary-trees) |
 | [0913-cat-and-mouse](https://github.com/saimanupadala/leetcode-problems-/tree/master/0913-cat-and-mouse) |
+| [0964-least-operators-to-express-number](https://github.com/saimanupadala/leetcode-problems-/tree/master/0964-least-operators-to-express-number) |
 ## Depth-First Search
 |  |
 | ------- |
