@@ -2009,6 +2009,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/saimanupadala/leetcode-problems-/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0951-flip-equivalent-binary-trees](https://github.com/saimanupadala/leetcode-problems-/tree/master/0951-flip-equivalent-binary-trees) |
 | [0959-regions-cut-by-slashes](https://github.com/saimanupadala/leetcode-problems-/tree/master/0959-regions-cut-by-slashes) |
+| [0965-univalued-binary-tree](https://github.com/saimanupadala/leetcode-problems-/tree/master/0965-univalued-binary-tree) |
 ## Tree
 |  |
 | ------- |
@@ -2098,6 +2099,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0938-range-sum-of-bst](https://github.com/saimanupadala/leetcode-problems-/tree/master/0938-range-sum-of-bst) |
 | [0951-flip-equivalent-binary-trees](https://github.com/saimanupadala/leetcode-problems-/tree/master/0951-flip-equivalent-binary-trees) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/saimanupadala/leetcode-problems-/tree/master/0958-check-completeness-of-a-binary-tree) |
+| [0965-univalued-binary-tree](https://github.com/saimanupadala/leetcode-problems-/tree/master/0965-univalued-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -2178,6 +2180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0938-range-sum-of-bst](https://github.com/saimanupadala/leetcode-problems-/tree/master/0938-range-sum-of-bst) |
 | [0951-flip-equivalent-binary-trees](https://github.com/saimanupadala/leetcode-problems-/tree/master/0951-flip-equivalent-binary-trees) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/saimanupadala/leetcode-problems-/tree/master/0958-check-completeness-of-a-binary-tree) |
+| [0965-univalued-binary-tree](https://github.com/saimanupadala/leetcode-problems-/tree/master/0965-univalued-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -2291,6 +2294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0934-shortest-bridge](https://github.com/saimanupadala/leetcode-problems-/tree/master/0934-shortest-bridge) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/saimanupadala/leetcode-problems-/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0959-regions-cut-by-slashes](https://github.com/saimanupadala/leetcode-problems-/tree/master/0959-regions-cut-by-slashes) |
+| [0965-univalued-binary-tree](https://github.com/saimanupadala/leetcode-problems-/tree/master/0965-univalued-binary-tree) |
 ## DP on Trees
 |  |
 | ------- |
