@@ -447,6 +447,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0956-tallest-billboard](https://github.com/saimanupadala/leetcode-problems-/tree/master/0956-tallest-billboard) |
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0960-delete-columns-to-make-sorted-iii) |
 | [0964-least-operators-to-express-number](https://github.com/saimanupadala/leetcode-problems-/tree/master/0964-least-operators-to-express-number) |
+| [0968-binary-tree-cameras](https://github.com/saimanupadala/leetcode-problems-/tree/master/0968-binary-tree-cameras) |
 ## Math
 |  |
 | ------- |
@@ -2014,6 +2015,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0951-flip-equivalent-binary-trees](https://github.com/saimanupadala/leetcode-problems-/tree/master/0951-flip-equivalent-binary-trees) |
 | [0959-regions-cut-by-slashes](https://github.com/saimanupadala/leetcode-problems-/tree/master/0959-regions-cut-by-slashes) |
 | [0965-univalued-binary-tree](https://github.com/saimanupadala/leetcode-problems-/tree/master/0965-univalued-binary-tree) |
+| [0968-binary-tree-cameras](https://github.com/saimanupadala/leetcode-problems-/tree/master/0968-binary-tree-cameras) |
 ## Tree
 |  |
 | ------- |
@@ -2104,6 +2106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0951-flip-equivalent-binary-trees](https://github.com/saimanupadala/leetcode-problems-/tree/master/0951-flip-equivalent-binary-trees) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/saimanupadala/leetcode-problems-/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0965-univalued-binary-tree](https://github.com/saimanupadala/leetcode-problems-/tree/master/0965-univalued-binary-tree) |
+| [0968-binary-tree-cameras](https://github.com/saimanupadala/leetcode-problems-/tree/master/0968-binary-tree-cameras) |
 ## Binary Tree
 |  |
 | ------- |
@@ -2185,6 +2188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0951-flip-equivalent-binary-trees](https://github.com/saimanupadala/leetcode-problems-/tree/master/0951-flip-equivalent-binary-trees) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/saimanupadala/leetcode-problems-/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0965-univalued-binary-tree](https://github.com/saimanupadala/leetcode-problems-/tree/master/0965-univalued-binary-tree) |
+| [0968-binary-tree-cameras](https://github.com/saimanupadala/leetcode-problems-/tree/master/0968-binary-tree-cameras) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -2311,6 +2315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0687-longest-univalue-path](https://github.com/saimanupadala/leetcode-problems-/tree/master/0687-longest-univalue-path) |
 | [0834-sum-of-distances-in-tree](https://github.com/saimanupadala/leetcode-problems-/tree/master/0834-sum-of-distances-in-tree) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/saimanupadala/leetcode-problems-/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
+| [0968-binary-tree-cameras](https://github.com/saimanupadala/leetcode-problems-/tree/master/0968-binary-tree-cameras) |
 ## Bidirectional Search
 |  |
 | ------- |
