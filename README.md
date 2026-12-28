@@ -295,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0953-verifying-an-alien-dictionary](https://github.com/saimanupadala/leetcode-problems-/tree/master/0953-verifying-an-alien-dictionary) |
 | [0955-delete-columns-to-make-sorted-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0955-delete-columns-to-make-sorted-ii) |
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0960-delete-columns-to-make-sorted-iii) |
+| [0966-vowel-spellchecker](https://github.com/saimanupadala/leetcode-problems-/tree/master/0966-vowel-spellchecker) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -851,6 +852,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0959-regions-cut-by-slashes](https://github.com/saimanupadala/leetcode-problems-/tree/master/0959-regions-cut-by-slashes) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0963-minimum-area-rectangle-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0963-minimum-area-rectangle-ii) |
+| [0966-vowel-spellchecker](https://github.com/saimanupadala/leetcode-problems-/tree/master/0966-vowel-spellchecker) |
 ## Array
 |  |
 | ------- |
@@ -1239,6 +1241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0962-maximum-width-ramp](https://github.com/saimanupadala/leetcode-problems-/tree/master/0962-maximum-width-ramp) |
 | [0963-minimum-area-rectangle-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0963-minimum-area-rectangle-ii) |
+| [0966-vowel-spellchecker](https://github.com/saimanupadala/leetcode-problems-/tree/master/0966-vowel-spellchecker) |
 ## Greedy
 |  |
 | ------- |
