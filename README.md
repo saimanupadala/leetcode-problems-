@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0942-di-string-match](https://github.com/saimanupadala/leetcode-problems-/tree/master/0942-di-string-match) |
 | [0948-bag-of-tokens](https://github.com/saimanupadala/leetcode-problems-/tree/master/0948-bag-of-tokens) |
 | [0962-maximum-width-ramp](https://github.com/saimanupadala/leetcode-problems-/tree/master/0962-maximum-width-ramp) |
+| [0969-pancake-sorting](https://github.com/saimanupadala/leetcode-problems-/tree/master/0969-pancake-sorting) |
 ## String
 |  |
 | ------- |
@@ -1243,6 +1244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0962-maximum-width-ramp](https://github.com/saimanupadala/leetcode-problems-/tree/master/0962-maximum-width-ramp) |
 | [0963-minimum-area-rectangle-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0963-minimum-area-rectangle-ii) |
 | [0966-vowel-spellchecker](https://github.com/saimanupadala/leetcode-problems-/tree/master/0966-vowel-spellchecker) |
+| [0969-pancake-sorting](https://github.com/saimanupadala/leetcode-problems-/tree/master/0969-pancake-sorting) |
 ## Greedy
 |  |
 | ------- |
@@ -1310,6 +1312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0948-bag-of-tokens](https://github.com/saimanupadala/leetcode-problems-/tree/master/0948-bag-of-tokens) |
 | [0954-array-of-doubled-pairs](https://github.com/saimanupadala/leetcode-problems-/tree/master/0954-array-of-doubled-pairs) |
 | [0955-delete-columns-to-make-sorted-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0955-delete-columns-to-make-sorted-ii) |
+| [0969-pancake-sorting](https://github.com/saimanupadala/leetcode-problems-/tree/master/0969-pancake-sorting) |
 ## Trie
 |  |
 | ------- |
@@ -1432,6 +1435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0948-bag-of-tokens](https://github.com/saimanupadala/leetcode-problems-/tree/master/0948-bag-of-tokens) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/saimanupadala/leetcode-problems-/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0954-array-of-doubled-pairs](https://github.com/saimanupadala/leetcode-problems-/tree/master/0954-array-of-doubled-pairs) |
+| [0969-pancake-sorting](https://github.com/saimanupadala/leetcode-problems-/tree/master/0969-pancake-sorting) |
 ## Backtracking
 |  |
 | ------- |
