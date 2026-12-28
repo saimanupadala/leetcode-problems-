@@ -599,6 +599,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0957-prison-cells-after-n-days](https://github.com/saimanupadala/leetcode-problems-/tree/master/0957-prison-cells-after-n-days) |
 | [0963-minimum-area-rectangle-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0963-minimum-area-rectangle-ii) |
 | [0964-least-operators-to-express-number](https://github.com/saimanupadala/leetcode-problems-/tree/master/0964-least-operators-to-express-number) |
+| [0970-powerful-integers](https://github.com/saimanupadala/leetcode-problems-/tree/master/0970-powerful-integers) |
 ## String Matching
 |  |
 | ------- |
@@ -855,6 +856,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0963-minimum-area-rectangle-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0963-minimum-area-rectangle-ii) |
 | [0966-vowel-spellchecker](https://github.com/saimanupadala/leetcode-problems-/tree/master/0966-vowel-spellchecker) |
+| [0970-powerful-integers](https://github.com/saimanupadala/leetcode-problems-/tree/master/0970-powerful-integers) |
 ## Array
 |  |
 | ------- |
@@ -2613,6 +2615,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0869-reordered-power-of-2](https://github.com/saimanupadala/leetcode-problems-/tree/master/0869-reordered-power-of-2) |
 | [0906-super-palindromes](https://github.com/saimanupadala/leetcode-problems-/tree/master/0906-super-palindromes) |
 | [0949-largest-time-for-given-digits](https://github.com/saimanupadala/leetcode-problems-/tree/master/0949-largest-time-for-given-digits) |
+| [0970-powerful-integers](https://github.com/saimanupadala/leetcode-problems-/tree/master/0970-powerful-integers) |
 ## Number Theory
 |  |
 | ------- |
