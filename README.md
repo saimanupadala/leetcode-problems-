@@ -860,6 +860,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0963-minimum-area-rectangle-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0963-minimum-area-rectangle-ii) |
 | [0966-vowel-spellchecker](https://github.com/saimanupadala/leetcode-problems-/tree/master/0966-vowel-spellchecker) |
 | [0970-powerful-integers](https://github.com/saimanupadala/leetcode-problems-/tree/master/0970-powerful-integers) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/saimanupadala/leetcode-problems-/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Array
 |  |
 | ------- |
@@ -1251,6 +1252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0966-vowel-spellchecker](https://github.com/saimanupadala/leetcode-problems-/tree/master/0966-vowel-spellchecker) |
 | [0969-pancake-sorting](https://github.com/saimanupadala/leetcode-problems-/tree/master/0969-pancake-sorting) |
 | [0973-k-closest-points-to-origin](https://github.com/saimanupadala/leetcode-problems-/tree/master/0973-k-closest-points-to-origin) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/saimanupadala/leetcode-problems-/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Greedy
 |  |
 | ------- |
@@ -2692,6 +2694,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/saimanupadala/leetcode-problems-/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0903-valid-permutations-for-di-sequence](https://github.com/saimanupadala/leetcode-problems-/tree/master/0903-valid-permutations-for-di-sequence) |
 | [0930-binary-subarrays-with-sum](https://github.com/saimanupadala/leetcode-problems-/tree/master/0930-binary-subarrays-with-sum) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/saimanupadala/leetcode-problems-/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Manacher
 |  |
 | ------- |
