@@ -604,6 +604,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0970-powerful-integers](https://github.com/saimanupadala/leetcode-problems-/tree/master/0970-powerful-integers) |
 | [0972-equal-rational-numbers](https://github.com/saimanupadala/leetcode-problems-/tree/master/0972-equal-rational-numbers) |
 | [0973-k-closest-points-to-origin](https://github.com/saimanupadala/leetcode-problems-/tree/master/0973-k-closest-points-to-origin) |
+| [0976-largest-perimeter-triangle](https://github.com/saimanupadala/leetcode-problems-/tree/master/0976-largest-perimeter-triangle) |
 ## String Matching
 |  |
 | ------- |
@@ -1255,6 +1256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/saimanupadala/leetcode-problems-/tree/master/0973-k-closest-points-to-origin) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/saimanupadala/leetcode-problems-/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0975-odd-even-jump](https://github.com/saimanupadala/leetcode-problems-/tree/master/0975-odd-even-jump) |
+| [0976-largest-perimeter-triangle](https://github.com/saimanupadala/leetcode-problems-/tree/master/0976-largest-perimeter-triangle) |
 ## Greedy
 |  |
 | ------- |
@@ -1323,6 +1325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0954-array-of-doubled-pairs](https://github.com/saimanupadala/leetcode-problems-/tree/master/0954-array-of-doubled-pairs) |
 | [0955-delete-columns-to-make-sorted-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0955-delete-columns-to-make-sorted-ii) |
 | [0969-pancake-sorting](https://github.com/saimanupadala/leetcode-problems-/tree/master/0969-pancake-sorting) |
+| [0976-largest-perimeter-triangle](https://github.com/saimanupadala/leetcode-problems-/tree/master/0976-largest-perimeter-triangle) |
 ## Trie
 |  |
 | ------- |
@@ -1448,6 +1451,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0969-pancake-sorting](https://github.com/saimanupadala/leetcode-problems-/tree/master/0969-pancake-sorting) |
 | [0973-k-closest-points-to-origin](https://github.com/saimanupadala/leetcode-problems-/tree/master/0973-k-closest-points-to-origin) |
 | [0975-odd-even-jump](https://github.com/saimanupadala/leetcode-problems-/tree/master/0975-odd-even-jump) |
+| [0976-largest-perimeter-triangle](https://github.com/saimanupadala/leetcode-problems-/tree/master/0976-largest-perimeter-triangle) |
 ## Backtracking
 |  |
 | ------- |
@@ -2985,6 +2989,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/saimanupadala/leetcode-problems-/tree/master/0455-assign-cookies) |
+| [0976-largest-perimeter-triangle](https://github.com/saimanupadala/leetcode-problems-/tree/master/0976-largest-perimeter-triangle) |
 ## Bitmask
 |  |
 | ------- |
@@ -3024,6 +3029,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0587-erect-the-fence](https://github.com/saimanupadala/leetcode-problems-/tree/master/0587-erect-the-fence) |
 | [0812-largest-triangle-area](https://github.com/saimanupadala/leetcode-problems-/tree/master/0812-largest-triangle-area) |
+| [0976-largest-perimeter-triangle](https://github.com/saimanupadala/leetcode-problems-/tree/master/0976-largest-perimeter-triangle) |
 ## Longest Common Subsequence
 |  |
 | ------- |
