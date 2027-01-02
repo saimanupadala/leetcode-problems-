@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0948-bag-of-tokens](https://github.com/saimanupadala/leetcode-problems-/tree/master/0948-bag-of-tokens) |
 | [0962-maximum-width-ramp](https://github.com/saimanupadala/leetcode-problems-/tree/master/0962-maximum-width-ramp) |
 | [0969-pancake-sorting](https://github.com/saimanupadala/leetcode-problems-/tree/master/0969-pancake-sorting) |
+| [0977-squares-of-a-sorted-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0977-squares-of-a-sorted-array) |
 ## String
 |  |
 | ------- |
@@ -1257,6 +1258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/saimanupadala/leetcode-problems-/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0975-odd-even-jump](https://github.com/saimanupadala/leetcode-problems-/tree/master/0975-odd-even-jump) |
 | [0976-largest-perimeter-triangle](https://github.com/saimanupadala/leetcode-problems-/tree/master/0976-largest-perimeter-triangle) |
+| [0977-squares-of-a-sorted-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0977-squares-of-a-sorted-array) |
 ## Greedy
 |  |
 | ------- |
@@ -1452,6 +1454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/saimanupadala/leetcode-problems-/tree/master/0973-k-closest-points-to-origin) |
 | [0975-odd-even-jump](https://github.com/saimanupadala/leetcode-problems-/tree/master/0975-odd-even-jump) |
 | [0976-largest-perimeter-triangle](https://github.com/saimanupadala/leetcode-problems-/tree/master/0976-largest-perimeter-triangle) |
+| [0977-squares-of-a-sorted-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0977-squares-of-a-sorted-array) |
 ## Backtracking
 |  |
 | ------- |
