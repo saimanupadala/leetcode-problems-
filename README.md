@@ -452,6 +452,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0964-least-operators-to-express-number](https://github.com/saimanupadala/leetcode-problems-/tree/master/0964-least-operators-to-express-number) |
 | [0968-binary-tree-cameras](https://github.com/saimanupadala/leetcode-problems-/tree/master/0968-binary-tree-cameras) |
 | [0975-odd-even-jump](https://github.com/saimanupadala/leetcode-problems-/tree/master/0975-odd-even-jump) |
+| [0978-longest-turbulent-subarray](https://github.com/saimanupadala/leetcode-problems-/tree/master/0978-longest-turbulent-subarray) |
 ## Math
 |  |
 | ------- |
@@ -1259,6 +1260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0975-odd-even-jump](https://github.com/saimanupadala/leetcode-problems-/tree/master/0975-odd-even-jump) |
 | [0976-largest-perimeter-triangle](https://github.com/saimanupadala/leetcode-problems-/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0977-squares-of-a-sorted-array) |
+| [0978-longest-turbulent-subarray](https://github.com/saimanupadala/leetcode-problems-/tree/master/0978-longest-turbulent-subarray) |
 ## Greedy
 |  |
 | ------- |
@@ -1718,6 +1720,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/saimanupadala/leetcode-problems-/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0904-fruit-into-baskets](https://github.com/saimanupadala/leetcode-problems-/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/saimanupadala/leetcode-problems-/tree/master/0930-binary-subarrays-with-sum) |
+| [0978-longest-turbulent-subarray](https://github.com/saimanupadala/leetcode-problems-/tree/master/0978-longest-turbulent-subarray) |
 ## Binary Search
 |  |
 | ------- |
