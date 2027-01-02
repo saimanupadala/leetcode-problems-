@@ -602,6 +602,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0964-least-operators-to-express-number](https://github.com/saimanupadala/leetcode-problems-/tree/master/0964-least-operators-to-express-number) |
 | [0970-powerful-integers](https://github.com/saimanupadala/leetcode-problems-/tree/master/0970-powerful-integers) |
 | [0972-equal-rational-numbers](https://github.com/saimanupadala/leetcode-problems-/tree/master/0972-equal-rational-numbers) |
+| [0973-k-closest-points-to-origin](https://github.com/saimanupadala/leetcode-problems-/tree/master/0973-k-closest-points-to-origin) |
 ## String Matching
 |  |
 | ------- |
@@ -1249,6 +1250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0963-minimum-area-rectangle-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0963-minimum-area-rectangle-ii) |
 | [0966-vowel-spellchecker](https://github.com/saimanupadala/leetcode-problems-/tree/master/0966-vowel-spellchecker) |
 | [0969-pancake-sorting](https://github.com/saimanupadala/leetcode-problems-/tree/master/0969-pancake-sorting) |
+| [0973-k-closest-points-to-origin](https://github.com/saimanupadala/leetcode-problems-/tree/master/0973-k-closest-points-to-origin) |
 ## Greedy
 |  |
 | ------- |
@@ -1440,6 +1442,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0950-reveal-cards-in-increasing-order](https://github.com/saimanupadala/leetcode-problems-/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0954-array-of-doubled-pairs](https://github.com/saimanupadala/leetcode-problems-/tree/master/0954-array-of-doubled-pairs) |
 | [0969-pancake-sorting](https://github.com/saimanupadala/leetcode-problems-/tree/master/0969-pancake-sorting) |
+| [0973-k-closest-points-to-origin](https://github.com/saimanupadala/leetcode-problems-/tree/master/0973-k-closest-points-to-origin) |
 ## Backtracking
 |  |
 | ------- |
@@ -1625,6 +1628,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/saimanupadala/leetcode-problems-/tree/master/0918-maximum-sum-circular-subarray) |
 | [0932-beautiful-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0932-beautiful-array) |
+| [0973-k-closest-points-to-origin](https://github.com/saimanupadala/leetcode-problems-/tree/master/0973-k-closest-points-to-origin) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -1664,6 +1668,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0871-minimum-number-of-refueling-stops](https://github.com/saimanupadala/leetcode-problems-/tree/master/0871-minimum-number-of-refueling-stops) |
 | [0882-reachable-nodes-in-subdivided-graph](https://github.com/saimanupadala/leetcode-problems-/tree/master/0882-reachable-nodes-in-subdivided-graph) |
 | [0912-sort-an-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0912-sort-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/saimanupadala/leetcode-problems-/tree/master/0973-k-closest-points-to-origin) |
 ## Merge Sort
 |  |
 | ------- |
@@ -2473,6 +2478,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0892-surface-area-of-3d-shapes](https://github.com/saimanupadala/leetcode-problems-/tree/master/0892-surface-area-of-3d-shapes) |
 | [0939-minimum-area-rectangle](https://github.com/saimanupadala/leetcode-problems-/tree/master/0939-minimum-area-rectangle) |
 | [0963-minimum-area-rectangle-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0963-minimum-area-rectangle-ii) |
+| [0973-k-closest-points-to-origin](https://github.com/saimanupadala/leetcode-problems-/tree/master/0973-k-closest-points-to-origin) |
 ## Euclidean Algorithm
 |  |
 | ------- |
@@ -2891,6 +2897,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/saimanupadala/leetcode-problems-/tree/master/0215-kth-largest-element-in-an-array) |
 | [0324-wiggle-sort-ii](https://github.com/saimanupadala/leetcode-problems-/tree/master/0324-wiggle-sort-ii) |
 | [0347-top-k-frequent-elements](https://github.com/saimanupadala/leetcode-problems-/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/saimanupadala/leetcode-problems-/tree/master/0973-k-closest-points-to-origin) |
 ## Eulerian Circuit
 |  |
 | ------- |
@@ -3098,4 +3105,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0959-regions-cut-by-slashes](https://github.com/saimanupadala/leetcode-problems-/tree/master/0959-regions-cut-by-slashes) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/saimanupadala/leetcode-problems-/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
